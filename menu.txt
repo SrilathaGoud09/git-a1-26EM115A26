@@ -1,3 +1,5 @@
-Samosa - 15
+Samosa - 20
 Idli - 30
 Dosa - 40
+Vada Pav - 25
+Poori - 35
